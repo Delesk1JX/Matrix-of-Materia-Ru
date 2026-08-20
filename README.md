@@ -1,4 +1,4 @@
-# Matrix-of-Materia-Ru
+# Matrix of Materia-Ru
 
 Информация: Перевод квестов и прочего контента в сборке Matrix of Materia. Ссылка на [сборку](https://www.curseforge.com/minecraft/modpacks/matrix-of-materia)
 
